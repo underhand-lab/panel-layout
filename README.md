@@ -2,9 +2,9 @@
 
 독립 React 패널 레이아웃. React 19, React DOM 19, react-resizable-panels 4.27 이상 4.x를 사용한다.
 
-사용 프로젝트의 `.npmrc`에 `@underhand-lab:registry=https://npm.pkg.github.com`을 설정한 뒤 `npm install @underhand-lab/panel-layout`을 실행한다. 비공개 패키지 설치에는 GitHub Packages 읽기 권한이 필요하다.
+사용 프로젝트의 `.npmrc`에 `@underhand-lab:registry=https://npm.pkg.github.com`을 설정한 뒤 `npm install @underhand-lab/panel-layout`을 실행한다. GitHub Packages에서 설치하려면 `read:packages` 권한을 가진 classic PAT로 npm을 인증한다. 토큰 없이 설치하려면 [GitHub Releases](https://github.com/underhand-lab/panel-layout/releases)의 버전별 `.tgz` 주소를 `npm install`에 전달한다.
 
-개발 환경에서는 Node.js 24로 `npm ci`와 `npm run build`를 실행한다. `npm pack`은 JS, CSS, TypeScript 선언을 빌드하고 배포 파일을 묶는다.
+개발 환경에서는 Node.js 24로 `npm ci`와 `npm run build`를 실행한다. `npm pack`은 JS, CSS, TypeScript 선언을 빌드하고 배포 파일을 묶는다. package.json 버전과 같은 `v<버전>` 태그를 올리면 GitHub Actions에서 GitHub Packages와 GitHub Releases에 배포한다.
 
 ```tsx
 import { GenericPanelLayout } from '@underhand-lab/panel-layout';
